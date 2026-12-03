@@ -59,37 +59,37 @@ FRASES = [
 CSS = b"""
 window { background: transparent; }
 .card {
-  background: alpha(#f5f5ff, 0.82);
-  border: 2px solid alpha(#978fff, 0.6);
+  background: alpha(#1f0c0f, 0.82);
+  border: 2px solid alpha(#ff7b87, 0.6);
   border-radius: 24px;
   padding: 14px 18px;
-  box-shadow: 0 4px 18px alpha(#645de2, 0.18);
-  color: #3b636e;
+  box-shadow: 0 4px 18px alpha(#e7485b, 0.18);
+  color: #ddc0dc;
   font-family: "JetBrainsMono Nerd Font";
 }
-.h      { color: #645de2; font-weight: 800; font-size: 12px; }
-.dim    { color: #8bb1bb; font-size: 11px; }
+.h      { color: #e7485b; font-weight: 800; font-size: 12px; }
+.dim    { color: #b87eb5; font-size: 11px; }
 .big    { font-size: 15px; font-weight: 800; }
-.clock  { font-size: 72px; font-weight: 800; color: #645de2; letter-spacing: -2px; }
-.sec    { font-size: 22px; font-weight: 800; color: #a6f5f1; }
-.temp   { font-size: 34px; font-weight: 800; color: #645de2; }
+.clock  { font-size: 72px; font-weight: 800; color: #e7485b; letter-spacing: -2px; }
+.sec    { font-size: 22px; font-weight: 800; color: #e18ff8; }
+.temp   { font-size: 34px; font-weight: 800; color: #e7485b; }
 .emoji  { font-size: 40px; }
-.now    { background: alpha(#d8d6ff, 0.9); border-radius: 16px; padding: 10px 12px; }
-.next   { background: alpha(#dbfbfa, 0.7); border-radius: 14px; padding: 8px 12px; }
+.now    { background: alpha(#301216, 0.9); border-radius: 16px; padding: 10px 12px; }
+.next   { background: alpha(#291230, 0.7); border-radius: 14px; padding: 8px 12px; }
 .quote  { font-size: 14px; font-style: italic; padding: 10px 22px; }
-progressbar trough   { background: alpha(#a6f5f1, 0.22); border-radius: 8px; min-height: 9px; }
-progressbar progress { background: linear-gradient(to right, #92f78f, #a6f5f1, #978fff); border-radius: 8px; min-height: 9px; }
+progressbar trough   { background: alpha(#e18ff8, 0.22); border-radius: 8px; min-height: 9px; }
+progressbar progress { background: linear-gradient(to right, #7791fc, #e18ff8, #ff7b87); border-radius: 8px; min-height: 9px; }
 button {
-  background: alpha(#d8d6ff, 0.8); color: #645de2; border: none; box-shadow: none;
+  background: alpha(#301216, 0.8); color: #e7485b; border: none; box-shadow: none;
   border-radius: 999px; padding: 4px 14px; font-weight: 800;
 }
-button:hover { background: #978fff; color: #fff; }
-textview, textview text { background: transparent; color: #3b636e; font-size: 13px; }
-.notes { background: alpha(#ffc9ed, 0.9); border-color: alpha(#f56bd7, 0.7); }
+button:hover { background: #ff7b87; color: #fff; }
+textview, textview text { background: transparent; color: #ddc0dc; font-size: 13px; }
+.notes { background: alpha(#323715, 0.9); border-color: alpha(#f4fc53, 0.7); }
 .day     { font-size: 12px; padding: 3px 0; border-radius: 999px; }
-.weekend { color: #8bb1bb; }
-.today   { background: #978fff; color: #ffffff; font-weight: 800; }
-.marked  { background: alpha(#a6f5f1, 0.35); color: #645de2; font-weight: 800; }
+.weekend { color: #b87eb5; }
+.today   { background: #ff7b87; color: #160d0d; font-weight: 800; }
+.marked  { background: alpha(#e18ff8, 0.35); color: #e7485b; font-weight: 800; }
 """
 
 

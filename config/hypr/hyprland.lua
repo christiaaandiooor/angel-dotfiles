@@ -58,6 +58,7 @@ local menu        = "rofi -show drun"
 hl.on("hyprland.start", function ()
   hl.exec_cmd("waybar")
   hl.exec_cmd("swaync")  -- notis + centro de control
+  hl.exec_cmd("~/.config/hypr/scripts/waybar-guard.py")  -- revive la waybar si desaparece (p. ej. tras suspender)
   hl.exec_cmd("nm-applet --indicator")
   hl.exec_cmd("blueman-applet")
   hl.exec_cmd("systemctl --user start hyprpolkitagent hyprpaper hypridle")
