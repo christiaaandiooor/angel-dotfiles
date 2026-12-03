@@ -15,25 +15,25 @@ ART = 96
 CSS = b"""
 window { background: transparent; }
 #card {
-  background: alpha(#f5faff, 0.86);
-  border: 2px solid alpha(#8fbfff, 0.75);
+  background: alpha(#fffaf5, 0.86);
+  border: 2px solid alpha(#ffcf8f, 0.75);
   border-radius: 24px;
   padding: 14px;
-  box-shadow: 0 4px 18px alpha(#5d99e2, 0.25);
+  box-shadow: 0 4px 18px alpha(#e2a65d, 0.25);
 }
-#title  { color: #3b6e5f; font: bold 13px "Noto Sans"; }
-#artist { color: #8bbbad; font: 11px "Noto Sans"; }
-#src    { color: #5d99e2; font: 10px "JetBrainsMono Nerd Font"; }
+#title  { color: #6e3b4a; font: bold 13px "Noto Sans"; }
+#artist { color: #bb8b99; font: 11px "Noto Sans"; }
+#src    { color: #e2a65d; font: 10px "JetBrainsMono Nerd Font"; }
 button {
-  background: alpha(#d6e9ff, 0.7); color: #5d99e2; border: none; box-shadow: none;
+  background: alpha(#ffecd6, 0.7); color: #e2a65d; border: none; box-shadow: none;
   border-radius: 999px; min-width: 30px; min-height: 30px; padding: 0;
   font: 15px "JetBrainsMono Nerd Font";
 }
-button:hover { background: #8fbfff; color: #fff; }
-#play { background: #8fbfff; color: #fff; min-width: 38px; min-height: 38px; }
-#play:hover { background: #5d99e2; }
-progressbar trough   { background: alpha(#a6f5ca, 0.25); border-radius: 6px; min-height: 5px; }
-progressbar progress { background: linear-gradient(to right, #8fbfff, #a6f5ca); border-radius: 6px; min-height: 5px; }
+button:hover { background: #ffcf8f; color: #fff; }
+#play { background: #ffcf8f; color: #fff; min-width: 38px; min-height: 38px; }
+#play:hover { background: #e2a65d; }
+progressbar trough   { background: alpha(#f5a6d1, 0.25); border-radius: 6px; min-height: 5px; }
+progressbar progress { background: linear-gradient(to right, #ffcf8f, #f5a6d1); border-radius: 6px; min-height: 5px; }
 """
 
 
