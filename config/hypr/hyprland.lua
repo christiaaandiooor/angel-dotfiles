@@ -343,6 +343,7 @@ hl.bind(mainMod .. " + G",         hl.dsp.exec_cmd("~/.config/hypr/scripts/showc
 hl.bind(mainMod .. " + Tab",       hl.dsp.exec_cmd("pkill -x rofi || ~/.config/hypr/scripts/overview.sh"))  -- 🪟 vista general
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd("pkill -f widgets/angel-desk.py || python3 ~/.config/hypr/widgets/angel-desk.py"))  -- widgets on/off
 hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("~/.config/hypr/scripts/cc.sh night"))  -- luz nocturna on/off
+hl.bind(mainMod .. " + SHIFT + O", hl.dsp.exec_cmd("~/.config/hypr/scripts/audio-salida.sh"))  -- audio: bocinas ⇄ TV
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprpicker -a -f hex && notify-send '🎨 color copiado' \"$(wl-paste)\""))  -- gotero de color
 -- 📸 capturas (con notificación cute)
 hl.bind("Print",                   hl.dsp.exec_cmd("~/.config/hypr/scripts/angel.sh shot-area"))
