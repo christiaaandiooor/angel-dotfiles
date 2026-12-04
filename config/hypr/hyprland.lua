@@ -28,6 +28,13 @@ hl.monitor({
     position = "0x0",
     scale    = 1,
 })
+-- 📺 TV por HDMI: a 1080p y escala 1 (la TV reporta 720p y un tamaño falso, por eso salía todo gigante)
+hl.monitor({
+    output   = "HDMI-A-1",
+    mode     = "1920x1080@60",
+    position = "1920x0",
+    scale    = 1,
+})
 hl.monitor({
     output   = "",
     mode     = "preferred",
@@ -205,6 +212,18 @@ hl.animation({ leaf = "borderangle",   enabled = true,  speed = 60,   bezier = "
 -- 🍡 ventanas que se mueven/redimensionan con rebotito
 hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 4,    spring = "boing" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
+
+-- 🖥️ escritorios fijos: 1-5 en la laptop, 6-10 en la TV (así no se brincan de pantalla)
+hl.workspace_rule({ workspace = "1", monitor = "eDP-1", default = true })
+hl.workspace_rule({ workspace = "2", monitor = "eDP-1" })
+hl.workspace_rule({ workspace = "3", monitor = "eDP-1" })
+hl.workspace_rule({ workspace = "4", monitor = "eDP-1" })
+hl.workspace_rule({ workspace = "5", monitor = "eDP-1" })
+hl.workspace_rule({ workspace = "6", monitor = "HDMI-A-1", default = true })
+hl.workspace_rule({ workspace = "7", monitor = "HDMI-A-1" })
+hl.workspace_rule({ workspace = "8", monitor = "HDMI-A-1" })
+hl.workspace_rule({ workspace = "9", monitor = "HDMI-A-1" })
+hl.workspace_rule({ workspace = "10", monitor = "HDMI-A-1" })
 
 -- Ref https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
 -- "Smart gaps" / "No gaps when only"

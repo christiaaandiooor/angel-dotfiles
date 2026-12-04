@@ -44,10 +44,16 @@
                 "3": "ʕ•ᴥ•ʔ",
                 "4": "(◕‿◕)",
                 "5": "(ᵔᴥᵔ)",
+                "6": "(˘ω˘)",
+                "7": "(•ᴗ•)",
+                "8": "ʕ•ᴥ•ʔ",
+                "9": "(◕‿◕)",
+                "10": "(ᵔᴥᵔ)",
                 "default": "(・ω・)"
             },
             "persistent-workspaces": {
-                "*": 5
+                "eDP-1": [1, 2, 3, 4, 5],
+                "HDMI-A-1": [6, 7, 8, 9, 10]
             },
             "on-scroll-up": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"e-1\" })'",
             "on-scroll-down": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"e+1\" })'"
